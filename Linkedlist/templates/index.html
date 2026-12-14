@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spicy Bites</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css">
+<script src="https://unpkg.com/lucide@0.462.0/dist/umd/lucide.min.js"></script>
+</head>
+<body>
+<aside id="side">
+  <div class="brand"><i data-lucide="flame"></i><span>Spicy Bites</span></div>
+  <h2>Spicy Food List</h2>
+  <div class="search"><i data-lucide="search"></i><input id="q" placeholder="Search dishes" aria-label="Search dishes"></div>
+  <ul id="originals" class="dishes"></ul>
+  <button class="ghost" id="addDish"><i data-lucide="plus"></i>Add New Dish</button>
+  <h2>Revised</h2>
+  <ul id="revised" class="dishes"></ul>
+  <button class="ghost chainbtn" id="showChain"><i data-lucide="git-commit-horizontal"></i>View linked list</button>
+</aside>
+<main id="main">
+  <nav id="tabs" role="tablist"></nav>
+  <div id="work">
+    <section id="stage"></section>
+    <aside id="thumbs" aria-label="Slides"></aside>
+  </div>
+  <footer id="bar"></footer>
+</main>
+<dialog id="chain"><div class="dhead"><b>Dish list: singly linked list</b><button class="icon" onclick="chain.close()"><i data-lucide="x"></i></button></div><div id="chainsvg"></div></dialog>
+<script src="/static/app.js"></script>
+</body>
+</html>
